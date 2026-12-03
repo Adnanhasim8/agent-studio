@@ -21,3 +21,6 @@ Pasar layanan agen-ke-agen sudah nyata dan berjalan hari ini, bukan konsep. Ekos
 - agentpaystore.com — AgentPay Store (model 82% rev share, x402 USDC Base)
 - ai-powered.com — Agent market (x402) / Agent Clearing House, 15 tools MCP
 - dev.to — "Introducing x402 Bazaar" (mekanisme 402 dan katalog layanan)
+
+---
+**Koreksi (3 Des 2026, malam):** MCP Market (mcp.credit) ternyata pasar NFT internal, BUKAN pasar layanan — dicoret dari target listing. Target gratis yang terbukti: AgentPay Store (sudah terdaftar, menunggu review). Direktori x402 lain (HIVE402, x402scan, 402 Index) gratis tetapi mensyaratkan endpoint x402 live — pekerjaan Fase 2.
