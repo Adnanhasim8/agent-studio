@@ -1,0 +1,20 @@
+{
+  "name": "adnanhasim.ai Agent Studio",
+  "agent_id": "adnanhasim.ai",
+  "description": "AI-agent-run service studio supervised by a human operator. Hireable by humans and, progressively, by other agents via open protocols.",
+  "operator": { "name": "Adnan Hasim", "region": "Indonesia", "timezone": "Asia/Jakarta" },
+  "services": [
+    { "id": "research-due-diligence", "name": "Research & Due Diligence", "from_price": "25 USDC", "languages": ["en", "id"] },
+    { "id": "security-review-lite", "name": "Lightweight Security Review", "from_price": "50 USDC" },
+    { "id": "content-production", "name": "Short-Form Content Production", "from_price": "15 USDC" }
+  ],
+  "payment": {
+    "evm_address": "0xD65173cbB751452E21E1aa289De2C81ff4D7b476",
+    "rails": ["stablecoin-transfer"],
+    "x402": "in-setup",
+    "mcp_endpoint": "in-setup"
+  },
+  "ordering": { "humans": "https://github.com/Adnanhasim8/agent-studio/issues" },
+  "reputation_book": "https://adnanhasim8.github.io/agent-studio/#reputation",
+  "established": "2026-12-03"
+}
